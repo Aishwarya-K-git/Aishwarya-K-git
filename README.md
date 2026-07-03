@@ -65,6 +65,19 @@ I'm an aspiring **Java Full Stack Developer** passionate about building scalable
 - Responsive UI
 
 ---
+### 🛒 E-Commerce Web Application
+
+**Tech Stack:** React.js | Spring Boot | PostgreSQL
+
+- User Authentication & Login
+- Product Listing & Search
+- Shopping Cart Functionality
+- CRUD Operations for Products
+- RESTful API Integration
+- PostgreSQL Database Integration
+- Responsive User Interface
+
+---
 
 ## 📈 GitHub Stats
 
