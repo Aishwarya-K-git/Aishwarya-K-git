@@ -14,7 +14,7 @@ I'm an aspiring **Java Full Stack Developer** passionate about building scalable
 - 🚀 Interested in Backend Development and Full Stack Development
 - 📚 Practicing Data Structures & Algorithms
 - 🤝 Open to Software Engineer and Java Full Stack Developer opportunities
-- 📫 Reach me at **your-email@example.com**
+- 📫 Reach me at **kaishwarya.ece.rymec@gmail.com**
 
 ---
 
@@ -90,9 +90,9 @@ I'm an aspiring **Java Full Stack Developer** passionate about building scalable
 
 ## 🌐 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-linkedin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/k-aishwarya-a48177353)
 
-[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:your-email@example.com)
+[![Gmail](https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail)](mailto:kaishwarya.ece.rymec@gmail.com)
 
 ---
 
